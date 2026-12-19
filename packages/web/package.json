@@ -19,6 +19,6 @@
     "@vigile/core": "workspace:*",
     "cytoscape": "^3.35.0",
     "cytoscape-elk": "^2.4.0",
-    "elkjs": "^0.12.1"
+    "elkjs": "^0.12.2"
   }
 }
